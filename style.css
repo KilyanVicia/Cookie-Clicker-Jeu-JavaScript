@@ -1,0 +1,145 @@
+html{
+    height: 99%;
+    width: 99%;
+}
+
+body{
+    height: 100%;
+    width: 100%;
+    border: none;
+    padding: none;
+    margin: none;
+}
+
+header{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #6F1A07;
+    box-shadow: inset rgb(0 0 0 / 87%) -1px 3px 20px 0px;
+}
+
+#page{
+    display: flex;
+    height: 91%;
+    width: 100%;
+}
+
+h1{
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-style: oblique;
+    letter-spacing: 3px;
+    text-align: center;
+    text-shadow: -4px 4px 0px black;
+    /* box-shadow: inset rgb(0 0 0 / 87%) -1px 3px 20px 0px; */
+}
+
+#titre{
+    position: relative;
+    width: 50%;
+    color: #ECF0F1;
+    text-align: center;
+}
+
+#score{
+    position: absolute;
+    left: 93%;
+    color: #ECF0F1;
+}
+
+#gauche{
+    background: linear-gradient(to bottom, #4b321c, #684c33 , #412915);
+    width: 25%;
+    /* border: 5px solid rgb(58, 48, 34); */
+    box-shadow: inset rgb(0 0 0) 2px 1px 20px 1px;
+}
+
+.achat , #achatTitre{
+    text-align: center;
+
+}
+
+.achat{
+     border: 3px solid black; 
+    border-radius: 5px;
+    font-size: 26px;
+    /* height: 28px; */
+    padding: 8px;
+    background-color: #2e78e3;
+    box-shadow: inset #000000cf 0px 0px 20px 4px;
+}
+
+.achat:hover{
+    background-color: #ebc59b;
+}
+
+.prix{
+    position: absolute;
+    color: #570000;
+
+}
+
+#prix0{
+    top: 20.6%;
+    left: 13%;
+    font-size: 22px;
+}
+
+#achatTitre{
+    font-size: xx-large;
+    color: #f1ecec;
+}
+
+#contener{
+    width: 100%;
+    display: flex;
+    align-items:center;
+    justify-content: center;
+    flex-direction: column;
+    border: 6px solid rgb(24, 15, 0);
+    background: linear-gradient(to bottom, #2E86AB, #29339b);
+}
+
+#logo{
+    max-width: 311px;
+    margin-bottom: 117px;
+}
+
+#logo:active{
+    transform: scale(1.2);
+}
+
+
+#scorecook{
+    font-size: 50px;
+    margin-bottom: 9%;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    letter-spacing: 2px;
+    color: #ECF0F1;
+    text-shadow: black -3px 3px 0px;
+}
+
+#droite{
+    background: linear-gradient(to bottom, #4b321c, #684c33 , #412915);
+    width: 25%;
+    /* border: 5px solid rgb(58, 48, 34); */
+    box-shadow: inset rgb(0 0 0) 0px 0px 20px 1px;
+}
+
+.cercle {
+    width: 20px;
+    height: 20px;
+    background-color: transparent;
+    border-radius: 50%; /* Crée un cercle */
+    border:3px solid black;
+}
+
+.lescercle{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    top: -17px;
+    position: relative;
+    margin-bottom: -25px;
+}
